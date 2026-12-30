@@ -2,7 +2,7 @@
 
 # נ.ס
 
-**מפתחת תוכנה | AI ו-Full Stack**
+**מפתחת תוכנה**
 
 ## טכנולוגיות
 - **צד שרת:** C#, .NET, Entity Framework, Web API, C++, C, Java, Python, Node.js, Express, REST API
